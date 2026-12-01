@@ -32,7 +32,29 @@
     <a href="mailto:tahirazeems145s@gmail.com"><img src="https://img.shields.io/badge/Email-tahirazeems145s-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     &nbsp;
     <a href="https://tahirazeemportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live_Site-22c55e?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
+    &nbsp;
+    <a href="https://github.com/tahirazeem145/tahirazeem145/blob/main/Tahir_Azeem_Resume.pdf"><img src="https://img.shields.io/badge/View_Resume-PDF-f472b6?style=for-the-badge&logo=readthedocs&logoColor=black" alt="View Resume" /></a>
+    &nbsp;
+    <a href="https://raw.githubusercontent.com/tahirazeem145/tahirazeem145/main/Tahir_Azeem_Resume.pdf"><img src="https://img.shields.io/badge/Download_Resume-PDF-ec4899?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume" /></a>
   </p>
+
+  <div align="left">
+  <details>
+  <summary>📄 <strong>Click to View Resume Summary &amp; Download PDF</strong></summary>
+  <br/>
+
+  **TAHIR AZEEM R** — *Software Engineer | Full-Stack Developer*  
+  📍 Tiruchirappalli, Tamil Nadu, India &nbsp;|&nbsp; 📞 `8610638708` &nbsp;|&nbsp; ✉️ `tahirazeems145s@gmail.com`  
+  🔗 [View Full PDF](https://github.com/tahirazeem145/tahirazeem145/blob/main/Tahir_Azeem_Resume.pdf) &nbsp;•&nbsp; [Download PDF](https://raw.githubusercontent.com/tahirazeem145/tahirazeem145/main/Tahir_Azeem_Resume.pdf)
+
+  - **Summary:** Computer Science and Engineering undergraduate and full-stack developer with hands-on experience in Java, JavaScript, React.js, Spring Boot, Node.js, and Supabase. Built and deployed 15+ web applications and co-founded an early-stage AI startup.
+  - **Technical Skills:** Java, JavaScript, React.js, HTML5, CSS3, Bootstrap, Spring Boot, Node.js, Express.js, REST APIs, Supabase, SQL, DSA, OOP, Git, GitHub, Postman, Vercel, Render.
+  - **Experience:** Co-founder &amp; Developer at **BOCT (AI Startup)** (2025 – 2026) — built the BOCT B1 Intelligence Engine, deployed conversational AI chatbots, led product development, and mentored interns.
+  - **Education:** B.E. in Computer Science and Engineering — J.J. College of Engineering and Technology (2024 – 2028 Expected), **CGPA: 8.40 / 10**.
+  - **Achievements:** 15+ shipped web projects, 50+ LeetCode problems solved, 7,000+ LinkedIn connections, Founder of *Tomorrow's Code* newsletter (3,000+ subscribers), Smart India Hackathon (SIH) participant.
+
+  </details>
+  </div>
 
   <br/>
   <img src="./flight-divider-02.svg" alt="NEXT: 02 Developer System" width="100%" />
@@ -212,7 +234,9 @@
   [**⌥ GitHub**](https://github.com/tahirazeem145) &nbsp;·&nbsp;
   [**💼 LinkedIn**](https://in.linkedin.com/in/tahirazeem-r) &nbsp;·&nbsp;
   [**✉️ Email**](mailto:tahirazeems145s@gmail.com) &nbsp;·&nbsp;
-  [**🌐 Portfolio**](https://tahirazeemportfolio.vercel.app)
+  [**🌐 Portfolio**](https://tahirazeemportfolio.vercel.app) &nbsp;·&nbsp;
+  [**📄 View Resume**](https://github.com/tahirazeem145/tahirazeem145/blob/main/Tahir_Azeem_Resume.pdf) &nbsp;·&nbsp;
+  [**⬇️ Download Resume**](https://raw.githubusercontent.com/tahirazeem145/tahirazeem145/main/Tahir_Azeem_Resume.pdf)
 
   <br/><br/>
   <sub>© 2026 Tahir Azeem • System Status: Nominal • Autonomous Builder</sub>
